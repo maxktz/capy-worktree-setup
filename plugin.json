@@ -1,11 +1,9 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "worktree-setup",
   "version": "1.0.0",
-  "description": "Run Max's worktree setup (Worktrunk pre-start hooks) in Capy worktrees on his devices, and keep his personal AGENTS files synced into Capy Drive.",
+  "description": "Run my dotfiles worktree setup in new Capy worktrees on my devices.",
   "extensions": {
     "ai.capy": {
-      "displayName": "Worktree setup",
       "hooks": "./hooks.ts"
     }
   }
